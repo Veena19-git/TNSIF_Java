@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2c.oops;
+package org.tnsif.cg.c2tc.oops;
 
 public class ObjectDemo_FoodIem {
 
