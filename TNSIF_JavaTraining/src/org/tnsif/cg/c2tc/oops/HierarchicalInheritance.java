@@ -1,48 +1,47 @@
 package org.tnsif.cg.c2tc.oops;
 
-//parent class
-class BankAccount2
+class BankAccount2 //parent class
 {
 	double balance=20000;
 	
 	void deposit(double amount)
 	{
-		if(amount>0) {
-			balance=balance=balance+amount;
-			System.out.println("Balance:" +balance);
+		if(amount>0)
+		{
+			balance=balance+amount;
+			System.out.println("Deposit successful");
 		}
-		else {
+		else
+		{
 			System.out.println("Invalid amount");
 		}
 	}
 }
 
-
-//child class
-class SavingsAccount1 extends BankAccount2
+class SavingAccount extends BankAccount2 //sub class
 {
 	void calculateInterest()
 	{
 		double interest=balance*5/100;
+		System.out.println("Interest "+interest);
 	}
 }
-
-
-//child class
-class CurrentAccount extends BankAccount2
+class CurrentAccount extends BankAccount2 //sub class
 {
-	void withdraw(double amount)
+	void withDraw(double amount)
 	{
 		double overdraftLimit=10000;
 		
 		if(amount<=balance+overdraftLimit)
 		{
 			balance=balance-amount;
-			System.out.println("Withdraw sucessful");
-			System.out.println("Balance:" +balance);
+			System.out.println("Withdraw successful");
+			System.out.println("balance: "+balance);
+			
 		}
-		else {
-			System.out.println("Oveerdraft limit exceeded");
+		else
+		{
+			System.out.println("Overdraft limit exceeded");
 		}
 	}
 }
@@ -51,12 +50,14 @@ class CurrentAccount extends BankAccount2
 public class HierarchicalInheritance {
 
 	public static void main(String[] args) {
-		CurrentAccount ca=new CurrentAccount();
-		SavingsAccount1 sa=new SavingsAccount1();
-		sa.deposit(2000);
-		sa.calculateInterest();
+		SavingAccount savings=new SavingAccount();
+		savings.deposit(10000);
+		savings.calculateInterest();
 		
-		ca.deposit(1000);
-		ca.withdraw(1000);
+		CurrentAccount current=new CurrentAccount();
+		current.deposit(20000);
+		current.withDraw(200);
+
 	}
+
 }
