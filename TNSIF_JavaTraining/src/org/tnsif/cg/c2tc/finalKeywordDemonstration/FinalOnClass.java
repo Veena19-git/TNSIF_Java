@@ -25,6 +25,8 @@ public class FinalOnClass {
 
 	public static void main(String[] args) 
 	{
+		AadharCard aadhar=new AadharCard();             //can create an object but cannot inherit
+		aadhar.display();
 		
 	}
 
