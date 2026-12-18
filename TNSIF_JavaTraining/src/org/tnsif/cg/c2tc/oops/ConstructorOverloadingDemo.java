@@ -1,7 +1,7 @@
 package org.tnsif.cg.c2tc.oops;
 
 
-class Employee1
+class Employee10
 {
 	int empId;
 	String name;
@@ -9,25 +9,25 @@ class Employee1
 	double salary;
 	
 	//default constructor
-	Employee1(){
+	Employee10(){
 		
 	}
 	
 	//constructor with 2 parameters
-	Employee1(int empId, String name){
+	Employee10(int empId, String name){
 		this.empId=empId;
 		this.name=name;
 	}
 	
 	//constructor with 3 parameters
-	Employee1(int empId, String name,String dept){
+	Employee10(int empId, String name,String dept){
 		this.empId=empId;
 		this.name=name;
 		this.dept=dept;
 	}
 	
 	//constructor with 4 parameters
-	Employee1(int empId, String name,String dept,double salary){
+	Employee10(int empId, String name,String dept,double salary){
 		this.empId=empId;
 		this.name=name;
 		this.dept=dept;
@@ -48,13 +48,13 @@ class Employee1
 public class ConstructorOverloadingDemo {
 
 	public static void main(String[] args) {
-		Employee1 emp1=new Employee1();
+		Employee10 emp1=new Employee10();
 		
-		Employee1 emp2=new Employee1(100,"Kunal");
+		Employee10 emp2=new Employee10(100,"Kunal");
 		
-		Employee1 emp3=new Employee1(101,"Siya","Software");
+		Employee10 emp3=new Employee10(101,"Siya","Software");
 		
-		Employee1 emp4=new Employee1(102,"Kiara","HR",100000);
+		Employee10 emp4=new Employee10(102,"Kiara","HR",100000);
 		
 		emp1.displayDetails();
 		emp2.displayDetails();
